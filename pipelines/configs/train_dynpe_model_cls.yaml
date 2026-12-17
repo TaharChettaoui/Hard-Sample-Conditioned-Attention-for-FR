@@ -1,0 +1,3 @@
+name: 'TrainDynPEModelClsPipeline'
+resume: ${trainers.resume}
+eval_pipeline_name: 'infer_dynpe_model_pipeline'  # Use DynPE inference pipeline

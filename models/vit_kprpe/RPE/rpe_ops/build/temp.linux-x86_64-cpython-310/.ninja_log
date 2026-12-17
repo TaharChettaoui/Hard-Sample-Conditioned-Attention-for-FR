@@ -1,0 +1,3 @@
+# ninja log v7
+0	10129	1797513863018551696	/home/chettaou/workspace/Hard-Sample-Conditioned-Attention-for-FR/models/vit_kprpe/RPE/rpe_ops/build/temp.linux-x86_64-cpython-310/rpe_index.o	20af6b3f2e870547
+0	29166	1797513863019192037	/home/chettaou/workspace/Hard-Sample-Conditioned-Attention-for-FR/models/vit_kprpe/RPE/rpe_ops/build/temp.linux-x86_64-cpython-310/rpe_index_cuda.o	e73816ab62390f05

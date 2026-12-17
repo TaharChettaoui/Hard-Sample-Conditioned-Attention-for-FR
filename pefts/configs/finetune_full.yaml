@@ -1,0 +1,4 @@
+name: full
+model_ckpt_dir: 'pretrained/best'
+classifier_ckpt_dir: 'pretrained/best'
+center_paths: []

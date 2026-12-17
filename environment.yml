@@ -1,0 +1,11 @@
+name: hardsample
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.*=*_cpython
+  - nvidia/label/cuda-12.1.1::cuda-toolkit
+  - gcc_linux-64=11
+  - gxx_linux-64=11
+  - pip
+  - pip:
+      - -r requirements.txt

@@ -1,0 +1,14 @@
+input_size: [3, 112, 112]
+color_space: 'RGB'
+name: 'small_dynpe'
+output_dim: 512
+start_from: ''
+freeze: False
+mask_ratio: 0.0
+
+# Dynamic Positional Encoding parameters
+use_adaptive_pe: True          # Enable adaptive PE based on augmentation intensity
+pe_lambda: 1.0                  # Sensitivity parameter (higher = more aggressive reduction)
+pe_weight_min: 0.1             # Minimum PE weight (prevents complete removal)
+pe_weight_function: 'linear'   # Options: 'linear', 'inverse', 'exp'
+intensity_normalize_factor: 2.0  # Normalization factor for intensity computation

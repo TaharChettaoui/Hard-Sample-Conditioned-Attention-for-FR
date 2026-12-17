@@ -1,0 +1,12 @@
+data_root: ${oc.env:DATA_ROOT}
+eval_every_n_epochs: 1
+per_epoch_evaluations: {
+    "scface_id_daytime_testids": {
+    'path': 'facerec_val/scface/scface_identification_daytime_last80',
+    'evaluation_type': 'scface',
+    'color_space': 'RGB',
+    'batch_size': 32,
+    'num_workers': 4
+  },
+}
+
