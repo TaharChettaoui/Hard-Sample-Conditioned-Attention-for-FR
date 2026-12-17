@@ -14,10 +14,10 @@ Multi-head attention in Vision Transformers (ViTs) allows independent attention 
 ---
 ### Pretrained Models
 
-| Backbone | Training Data | IJB-B (TAR@FAR=1e-4) | IJB-C (TAR@FAR=1e-4) | TinyFace (Rank-1) | TinyFace (Rank-5) | Download |
-|:---|:---|:---:|:---:|:---:|:---:|:---:|
-| ViT-B-HarDis | MS1MV3 | 96.14 | 97.34 | 73.52 | 76.74 | [Link]() |
-| ViT-B-HarDis | WebFace4M | 95.84 | 97.24 | 75.97 | 78.33 | [Link]() |
+| Backbone | Training Data | IJB-B (TAR@FAR=1e-4) | IJB-C (TAR@FAR=1e-4) | TinyFace (Rank-1) | Download |
+|:---|:---|:---:|:---:|:---:|:---:|
+| ViT-B-HarDis | MS1MV3 | 96.14 | 97.34 | 73.52 | [Link]() |
+| ViT-B-HarDis | WebFace4M | 95.84 | 97.24 | 75.97 | [Link]() |
 
 After downloading, place the checkpoints in `pretrained_models/` (see the folder layout below).
 
