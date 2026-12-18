@@ -1,4 +1,4 @@
-data_root: '/igd/a1/Share/Biometrics/Datasets'
+data_root: ${oc.env:DATA_ROOT}
 eval_every_n_epochs: 1
 per_epoch_evaluations: {
   "lfw": {

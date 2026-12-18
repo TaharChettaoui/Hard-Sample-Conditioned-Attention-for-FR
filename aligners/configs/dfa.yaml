@@ -1,6 +1,6 @@
 name: differentiable_face_aligner
 arch: 'mobile0.25'
-start_from: '/home/chettaou/workspace/Hard-Sample-Conditioned-Attention-for-FR/pretrained_models/alignment/dfa_mobilenet/model.pt'
+start_from: ${oc.env:DATA_ROOT}
 freeze: True
 
 input_padding_ratio: 0 # pad the input to this size before resize

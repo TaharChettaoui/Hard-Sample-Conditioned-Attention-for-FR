@@ -1,5 +1,5 @@
 
-data_root: '/igd/a1/Share/Biometrics/Datasets'
+data_root: ${oc.env:DATA_ROOT}
 rec: 'MS1MV3_sub/MS1MV3_10k'
 color_space: 'RGB'
 num_classes: 10000
