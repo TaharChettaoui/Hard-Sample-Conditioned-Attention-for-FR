@@ -195,7 +195,7 @@ class VisionTransformerWithKPRPE(nn.Module):
         self.add_register_token = add_register_token
         self.decorr_layers = decorr_layers
 
-        if len(self.decorr_layers) > 0:
+        if self.decorr_layers is not None and len(self.decorr_layers) > 0:
             print("Decorr_layers:")
             print(decorr_layers)
 
@@ -333,7 +333,7 @@ class VisionTransformerWithKPRPE(nn.Module):
                 x = checkpoint(func, x, extra_ctx_)
             else:
                 x = func(x, extra_ctx=extra_ctx_)
-                if block_idx in self.decorr_layers:
+                if self.decorr_layers is not None and block_idx in self.decorr_layers:
                         self.decorr_attn_maps.append(func.attn.attn_weights)
         
         x = self.norm(x.float())

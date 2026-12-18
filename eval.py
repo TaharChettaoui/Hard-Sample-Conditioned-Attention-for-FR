@@ -49,7 +49,7 @@ if __name__ == '__main__':
     parser.add_argument('--precision', type=str, default='32-true')
     parser.add_argument('--eval_config_name', type=str, default='full')
     parser.add_argument('--pipeline_name', type=str, default='default')
-    parser.add_argument('--ckpt_dir', type=str, default="/igd/a1/home/ozgur/output_CVLface/run_v1/9_vit_small_droppe80_WF4M_adaface_w_pe_wo_da_11-06_0/checkpoints/best")
+    parser.add_argument('--ckpt_dir', type=str, default="")
     args = parser.parse_args()
 
     # setup output dir
@@ -71,7 +71,7 @@ if __name__ == '__main__':
         aligner_config.start_from = os.path.join(args.ckpt_dir, 'aligner.pt')
         aligner = get_aligner(aligner_config)
     else:
-        aligner_config = load_config(os.path.join(root, 'research/recognition/code/', task, f'aligners/configs/none.yaml'))
+        aligner_config = load_config(os.path.join(root, f'pretrained_models/alignment/dfa_mobilenet/model.yaml'))
         aligner = get_aligner(aligner_config)
 
 
