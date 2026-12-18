@@ -78,11 +78,14 @@ This code builds on [CVLface](https://github.com/mk-minchul/CVLface), including 
 If you find this work useful, please cite:
 
 ```bibtex
-@InProceedings{Chettaoui_2027_WACV,
-    author    = {Chettaoui, Tahar and Ozgur, Guray and Caldeira, Eduarda and Damer, Naser and Boutros, Fadi},
-    title     = {Hard Sample-Conditioned Decorrelated Attention for Robust Face Recognition},
-    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
-    year      = {2027}
+@misc{chettaoui2026hardsampleconditioneddecorrelatedattention,
+      title={Hard Sample-Conditioned Decorrelated Attention for Robust Face Recognition}, 
+      author={Tahar Chettaoui and Guray Ozgur and Eduarda Caldeira and Naser Damer and Fadi Boutros},
+      year={2026},
+      eprint={2610.41789},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2610.41789}, 
 }
 ```
 
